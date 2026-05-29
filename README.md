@@ -2,6 +2,7 @@
 
 A single-page React + TypeScript dashboard built for NorthStar Analytics' CFO office. Seven KPIs are derived from a flat CSV at runtime; clicking any card opens a full drill-down with a time series, dimension breakdowns, and QoQ/YoY growth tables.
 
+Project Live - https://northstar-dashboard-4n5804uid-aryandixits-projects.vercel.app/
 ---
 
 ## Quick Start
